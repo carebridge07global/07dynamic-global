@@ -1,414 +1,69 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>CareBridge'07 Dynamic Global Ltd | Care governance science and dignity telemetry</title>
-<meta name="description" content="CareBridge'07 helps care institutions in low- and middle-income countries measure whether older people experience dignity, through dignity audits, staff training and the Geriatric Dignity Index.">
-<meta property="og:title" content="CareBridge'07 Dynamic Global Ltd">
-<meta property="og:description" content="Care governance science and dignity telemetry for low- and middle-income countries.">
-<meta property="og:type" content="website">
-<meta name="theme-color" content="#16215A">
-<link rel="icon" href="official-logo.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&display=swap" rel="stylesheet">
-<script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Organization","name":"CareBridge'07 Dynamic Global Ltd","url":"https://carebridge07global-boop.github.io/07dynamic-global/","email":"Carebridge07global@gmail.com","foundingDate":"2025-08-25","identifier":"RC 8734346","founder":{"@type":"Person","name":"Ayomide Idris Sanni","sameAs":["https://orcid.org/0009-0002-4051-2652","https://www.linkedin.com/in/ayomide-sanni-971840103"]},"areaServed":["Nigeria","Oman"]}
-</script>
-<style>
-:root{
-  --indigo:#16215A; --indigo-2:#222F7A; --ink:#141B36; --chalk:#F4F6FA; --mist:#E3E8F3;
-  --ochre:#D58A1B; --ochre-ink:#8A540A; --line:#C9D1E6; --white:#fff;
-  --serif:"Source Serif 4",Georgia,"Times New Roman",serif;
-  --sans:"Public Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
-  --wrap:1120px;
-}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:84px}
-body{margin:0;background:var(--chalk);color:var(--ink);font:400 17px/1.65 var(--sans);-webkit-font-smoothing:antialiased}
-img{max-width:100%;display:block}
-a{color:var(--indigo-2)}
-a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--ochre);outline-offset:3px;border-radius:4px}
-.wrap{max-width:var(--wrap);margin:0 auto;padding:0 24px}
-.skip{position:absolute;left:-999px;top:8px;background:var(--white);color:var(--ink);padding:10px 14px;border-radius:6px;z-index:100}
-.skip:focus{left:8px}
-
-/* header */
-.site-header{position:sticky;top:0;z-index:50;background:rgba(244,246,250,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
-.bar{display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:72px}
-.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--ink)}
-.brand img{width:44px;height:44px;object-fit:contain}
-.brand span{font:600 19px/1.15 var(--serif)}
-.brand small{display:block;font:400 12.5px/1.2 var(--sans);color:#4A5478}
-nav ul{display:flex;gap:26px;list-style:none;margin:0;padding:0}
-nav a{text-decoration:none;color:var(--ink);font-weight:500;font-size:15.5px;padding:6px 0;border-bottom:2px solid transparent}
-nav a:hover{border-color:var(--ochre)}
-.btn{display:inline-block;text-decoration:none;font:600 15.5px/1 var(--sans);padding:14px 22px;border-radius:6px;border:2px solid transparent;transition:background .15s,color .15s,border-color .15s}
-.btn-solid{background:var(--ochre);color:#1A1200}
-.btn-solid:hover{background:#E49A2C}
-.btn-line{border-color:rgba(255,255,255,.55);color:var(--white)}
-.btn-line:hover{border-color:var(--white);background:rgba(255,255,255,.08)}
-.btn-dark{background:var(--indigo);color:var(--white)}
-.btn-dark:hover{background:var(--indigo-2)}
-.btn-ghost{border-color:var(--indigo);color:var(--indigo)}
-.btn-ghost:hover{background:var(--indigo);color:var(--white)}
-.menu-toggle{display:none;background:none;border:1.5px solid var(--ink);color:var(--ink);border-radius:6px;padding:9px 14px;font:600 14.5px var(--sans);cursor:pointer}
-
-/* hero */
-.hero{background:var(--indigo);color:var(--chalk);position:relative;overflow:hidden}
-.hero::before{content:"";position:absolute;inset:0;opacity:.16;background-image:radial-gradient(circle at 50% 50%,transparent 0 5px,#fff 5.5px 6.5px,transparent 7px),radial-gradient(circle at 50% 50%,#fff 0 1.6px,transparent 2px);background-size:46px 46px,46px 46px;background-position:0 0,23px 23px;-webkit-mask-image:linear-gradient(100deg,transparent 35%,#000 100%);mask-image:linear-gradient(100deg,transparent 35%,#000 100%)}
-.hero .wrap{position:relative;display:grid;grid-template-columns:1.08fr .92fr;gap:48px;align-items:center;padding-top:84px;padding-bottom:84px}
-.hero h1{font:700 clamp(2.3rem,4.6vw,3.65rem)/1.08 var(--serif);margin:0 0 22px;letter-spacing:-.012em}
-.hero p.lead{font-size:1.16rem;line-height:1.6;color:#D6DCF1;max-width:34em;margin:0 0 32px}
-.hero .actions{display:flex;flex-wrap:wrap;gap:14px}
-.hero .tag{font:500 15px/1.4 var(--sans);color:#AEB8E0;margin:0 0 18px}
-.radar-card{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.18);border-radius:14px;padding:22px 18px 18px}
-.radar-card svg{width:100%;height:auto;display:block}
-.ring{fill:none;stroke:rgba(255,255,255,.18);stroke-width:1}
-.axis{stroke:rgba(255,255,255,.14);stroke-width:1}
-.lbl{fill:#D6DCF1;font:500 15.5px var(--sans)}
-.exp{fill:rgba(213,138,27,.30);stroke:var(--ochre);stroke-width:2.5;stroke-linejoin:round}
-.gov{fill:rgba(255,255,255,.07);stroke:#CFD6F2;stroke-width:2;stroke-dasharray:6 5;stroke-linejoin:round}
-.dot{fill:var(--ochre)}
-.radar-key{display:flex;flex-wrap:wrap;gap:8px 22px;margin:12px 4px 0;font-size:13.5px;color:#D6DCF1}
-.radar-key i{display:inline-block;width:22px;height:0;vertical-align:middle;margin-right:8px}
-.k-exp{border-top:3px solid var(--ochre)}.k-gov{border-top:2px dashed #CFD6F2}
-.radar-note{margin:10px 4px 0;font-size:13px;color:#AEB8E0}
-@media (prefers-reduced-motion:no-preference){
-  .exp,.gov{animation:draw 1.3s ease-out both}
-  .gov{animation-delay:.15s}
-  .dot{animation:fade .6s ease-out .9s both}
-  @keyframes draw{from{opacity:0;transform:scale(.55);transform-origin:210px 210px}to{opacity:1;transform:scale(1);transform-origin:210px 210px}}
-  @keyframes fade{from{opacity:0}to{opacity:1}}
-}
-
-/* sections */
-section{padding:88px 0}
-h2{font:700 clamp(1.8rem,3.2vw,2.45rem)/1.15 var(--serif);margin:0 0 14px;letter-spacing:-.01em;text-wrap:balance}
-.sec-lead{font-size:1.1rem;max-width:40em;color:#3A4468;margin:0 0 44px}
-h3{font:600 1.3rem/1.25 var(--serif);margin:0 0 8px}
-
-/* approach: a real sequence */
-.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:0;counter-reset:s;position:relative}
-.steps li{padding:0 22px 0 0;position:relative}
-.steps li::before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:var(--indigo);color:#fff;font:600 16px var(--sans);margin-bottom:16px;position:relative;z-index:1}
-.steps li::after{content:"";position:absolute;left:38px;right:0;top:19px;height:2px;background:var(--line)}
-.steps li:last-child::after{display:none}
-.steps p{margin:0;color:#3A4468;font-size:16px}
-.gap-callout{margin-top:52px;background:var(--white);border-left:5px solid var(--ochre);padding:26px 30px;border-radius:0 10px 10px 0;max-width:820px}
-.gap-callout p{margin:0}
-
-/* services: ruled rows, not cards */
-.services{background:var(--white)}
-.svc{display:grid;grid-template-columns:.8fr 1.2fr;gap:40px;padding:34px 0;border-top:1px solid var(--line)}
-.svc:last-of-type{border-bottom:1px solid var(--line)}
-.svc ul{margin:0;padding:0 0 0 20px;color:#3A4468}
-.svc li{margin-bottom:6px}
-.svc p{margin:0 0 12px;color:#3A4468}
-.engage{margin-top:36px;display:flex;flex-wrap:wrap;gap:16px;align-items:center}
-.engage span{color:#3A4468}
-
-/* publications */
-.frame-list{border-top:2px solid var(--indigo)}
-.frame{display:grid;grid-template-columns:minmax(150px,.5fr) 1.5fr auto;gap:12px 28px;padding:22px 0;border-bottom:1px solid var(--line);align-items:baseline}
-.frame b{font:700 1.15rem var(--serif)}
-.frame p{margin:0;color:#3A4468;font-size:16px}
-.chip{font:600 13px/1 var(--sans);padding:7px 11px;border-radius:99px;white-space:nowrap}
-.chip-field{background:#FBEBCF;color:var(--ochre-ink)}
-.chip-dev{background:var(--mist);color:#31407F}
-.books{display:grid;grid-template-columns:1fr 1fr;gap:56px;margin-top:64px}
-.book{display:grid;grid-template-columns:180px 1fr;gap:28px;align-items:start}
-.cover{position:relative;width:180px;aspect-ratio:2/3;border-radius:3px 8px 8px 3px;padding:20px 16px;display:flex;flex-direction:column;justify-content:space-between;color:#fff;box-shadow:-5px 0 0 rgba(0,0,0,.28) inset,10px 14px 26px rgba(20,27,54,.28)}
-.cover.c1{background:linear-gradient(160deg,#16215A,#0E1740)}
-.cover.c2{background:linear-gradient(160deg,#0F4C4A,#0A3231)}
-.cover .t{font:700 17px/1.15 var(--serif)}
-.cover .s{font:400 10.5px/1.35 var(--sans);opacity:.85;margin-top:8px}
-.cover .a{font:500 10px/1.3 var(--sans);color:#F0C46E}
-.cover .rule{height:2px;width:34px;background:#E0A93D;margin:10px 0}
-.book h3{margin-top:2px}
-.book p{margin:0 0 14px;color:#3A4468;font-size:16px}
-.book .meta{font-size:14px;color:#55608A}
-.mock-note{margin-top:22px;font-size:13.5px;color:#55608A}
-
-/* founder */
-.founder{background:var(--indigo);color:var(--chalk)}
-.founder .wrap{display:grid;grid-template-columns:300px 1fr;gap:56px;align-items:start}
-.founder img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:10px;background:#2B3880}
-.founder p{color:#D6DCF1;max-width:38em}
-.founder a{color:#F0C46E}
-.founder .links{display:flex;gap:20px;flex-wrap:wrap;margin-top:22px}
-.creds{list-style:none;margin:22px 0 0;padding:0;display:grid;gap:8px;color:#D6DCF1;font-size:15.5px}
-
-/* contact */
-.contact-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:56px}
-.contact dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:14px 24px}
-.contact dt{font-weight:600}
-.contact dd{margin:0}
-.hubs{background:var(--white);border:1px solid var(--line);border-radius:10px;padding:26px 28px}
-.hubs h3{font-size:1.1rem}
-.hubs p{margin:0 0 14px;color:#3A4468;font-size:16px}
-
-footer{background:#0E1740;color:#AEB8E0;padding:40px 0 48px;font-size:14px;line-height:1.6}
-footer .wrap>p{max-width:62em;margin:0 0 10px}
-footer a{color:#D6DCF1}
-
-/* responsive */
-@media (max-width:900px){
-  .hero .wrap{grid-template-columns:1fr;padding-top:56px;padding-bottom:56px}
-  .steps{grid-template-columns:1fr 1fr;row-gap:34px}
-  .steps li::after{display:none}
-  .svc{grid-template-columns:1fr;gap:12px}
-  .books{grid-template-columns:1fr;gap:48px}
-  .founder .wrap,.contact-grid{grid-template-columns:1fr;gap:34px}
-  .founder img{max-width:300px}
-  .frame{grid-template-columns:1fr auto}
-  .frame p{grid-column:1/-1}
-  section{padding:64px 0}
-  .menu-toggle{display:inline-block}
-  nav{display:none;position:absolute;left:0;right:0;top:100%;background:var(--chalk);border-bottom:1px solid var(--line);padding:10px 24px 18px}
-  nav.open{display:block}
-  nav ul{flex-direction:column;gap:4px}
-  nav a{display:block;padding:12px 0}
-  .bar > .btn{display:none}
-}
-@media (max-width:520px){
-  .book{grid-template-columns:1fr}
-  .steps{grid-template-columns:1fr}
-  .brand small{display:none}
-}
-.buy{display:flex;flex-wrap:wrap;gap:10px}.also{margin:28px 0 0;max-width:62ch;color:var(--ink);opacity:.85}
-dd{overflow-wrap:anywhere}dd,.contact-grid>*{min-width:0}
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#082a1a">
+  <title>Privacy Notice | CareBridge’07</title>
+  <meta name="description" content="How CareBridge’07 Dynamic Global Ltd handles personal information, in line with the Nigeria Data Protection Act 2023.">
+  <link rel="canonical" href="https://carebridge07global.github.io/07dynamic-global/privacy/">
+  <link rel="icon" href="../logo-mark.png">
+  <script>document.documentElement.classList.add('js');</script>
+  <link rel="stylesheet" href="../styles.css">
 </head>
 <body>
-<a class="skip" href="#main">Skip to content</a>
-
-<header class="site-header">
-  <div class="wrap bar">
-    <a class="brand" href="#top" aria-label="CareBridge'07 Dynamic Global Ltd, home">
-      <img src="official-logo.png" alt="" width="44" height="44">
-      <span>CareBridge'07<small>Dynamic Global Ltd</small></span>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="header scrolled" id="top">
+  <div class="container nav-wrap">
+    <a class="brand" href="../index.html" aria-label="CareBridge’07 home">
+      <img src="../logo-mark.png" alt="CareBridge’07 logo" width="46" height="46">
+      <span><strong>CareBridge’07</strong><small>Dynamic Global Ltd</small></span>
     </a>
-    <nav id="site-nav" aria-label="Main">
-      <ul>
-        <li><a href="#approach">Approach</a></li>
-        <li><a href="#services">Services</a></li>
-        <li><a href="#publications">Publications &amp; Frameworks</a></li>
-        <li><a href="#founder">Founder</a></li>
-        <li><a href="#contact">Contact</a></li>
-      </ul>
+    <nav id="primary-nav" aria-label="Main navigation" style="display:flex">
+      <a href="../index.html#research">Research</a>
+      <a href="../index.html#publications">Publications</a>
+      <a href="../index.html#contact">Contact</a>
     </nav>
-    <a class="btn btn-dark" href="mailto:Carebridge07global@gmail.com?subject=Dignity%20audit%20enquiry">Request a dignity audit</a>
-    <button class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <a class="nav-cta" href="../index.html">Back to main site</a>
   </div>
 </header>
-
 <main id="main">
-<div id="top"></div>
-<section class="hero" aria-labelledby="hero-title" style="padding:0">
-  <div class="wrap">
-    <div>
-      <p class="tag">Nigeria and Oman</p>
-      <h1 id="hero-title">Pioneering Care Governance Science &amp; Dignity Telemetry for LMICs.</h1>
-      <p class="lead">We help care institutions measure whether older people actually experience dignity, then give providers and public agencies an auditable way to act on what the data shows.</p>
-      <div class="actions">
-        <a class="btn btn-solid" href="mailto:Carebridge07global@gmail.com?subject=Dignity%20audit%20enquiry">Request a dignity audit</a>
-        <a class="btn btn-line" href="#publications">See publications and frameworks</a>
-      </div>
+  <section class="tp-hero" style="padding:130px 0 60px">
+    <div class="container">
+      <p class="eyebrow light">Privacy notice</p>
+      <h1 style="font-size:clamp(2.4rem,6vw,4rem)">How we handle <em>personal information</em></h1>
+      <p class="large light-lead">Last updated 10 December 2026. We aim to handle personal data in line with the Nigeria Data Protection Act 2023.</p>
     </div>
-    <figure class="radar-card" style="margin:0" aria-label="Illustrative chart comparing experienced dignity with governance readiness across eight domains">
-      <svg viewBox="-40 0 500 420" role="img" aria-label="Radar chart of eight dignity domains. Experienced dignity sits outside governance readiness in every domain, which shows the experience-governance gap.">
-        <polygon points="210.0,172.5 236.5,183.5 247.5,210.0 236.5,236.5 210.0,247.5 183.5,236.5 172.5,210.0 183.5,183.5" class="ring"/><polygon points="210.0,135.0 263.0,157.0 285.0,210.0 263.0,263.0 210.0,285.0 157.0,263.0 135.0,210.0 157.0,157.0" class="ring"/><polygon points="210.0,97.5 289.5,130.5 322.5,210.0 289.5,289.5 210.0,322.5 130.5,289.5 97.5,210.0 130.5,130.5" class="ring"/><polygon points="210.0,60.0 316.1,103.9 360.0,210.0 316.1,316.1 210.0,360.0 103.9,316.1 60.0,210.0 103.9,103.9" class="ring"/><line x1="210" y1="210" x2="210.0" y2="60.0" class="axis"/><line x1="210" y1="210" x2="316.1" y2="103.9" class="axis"/><line x1="210" y1="210" x2="360.0" y2="210.0" class="axis"/><line x1="210" y1="210" x2="316.1" y2="316.1" class="axis"/><line x1="210" y1="210" x2="210.0" y2="360.0" class="axis"/><line x1="210" y1="210" x2="103.9" y2="316.1" class="axis"/><line x1="210" y1="210" x2="60.0" y2="210.0" class="axis"/><line x1="210" y1="210" x2="103.9" y2="103.9" class="axis"/><polygon points="210.0,141.0 275.8,144.2 261.0,210.0 265.2,265.2 210.0,270.0 178.2,241.8 147.0,210.0 171.8,171.8" class="gov"/><polygon points="210.0,93.0 299.1,120.9 294.0,210.0 286.4,286.4 210.0,285.0 154.8,265.2 114.0,210.0 146.4,146.4" class="exp"/><circle cx="210.0" cy="93.0" r="4" class="dot"/><circle cx="299.1" cy="120.9" r="4" class="dot"/><circle cx="294.0" cy="210.0" r="4" class="dot"/><circle cx="286.4" cy="286.4" r="4" class="dot"/><circle cx="210.0" cy="285.0" r="4" class="dot"/><circle cx="154.8" cy="265.2" r="4" class="dot"/><circle cx="114.0" cy="210.0" r="4" class="dot"/><circle cx="146.4" cy="146.4" r="4" class="dot"/><text x="210.0" y="34.5" text-anchor="middle" dominant-baseline="middle" class="lbl">Autonomy</text><text x="334.1" y="85.9" text-anchor="start" dominant-baseline="middle" class="lbl">Respect</text><text x="385.5" y="210.0" text-anchor="start" dominant-baseline="middle" class="lbl">Participation</text><text x="334.1" y="334.1" text-anchor="start" dominant-baseline="middle" class="lbl">Safety</text><text x="210.0" y="385.5" text-anchor="middle" dominant-baseline="middle" class="lbl">Access</text><text x="85.9" y="334.1" text-anchor="end" dominant-baseline="middle" class="lbl">Continuity</text><text x="34.5" y="210.0" text-anchor="end" dominant-baseline="middle" class="lbl">Wellbeing</text><text x="85.9" y="85.9" text-anchor="end" dominant-baseline="middle" class="lbl">Meaning</text>
-      </svg>
-      <div class="radar-key"><span><i class="k-exp"></i>Dignity experienced by older people</span><span><i class="k-gov"></i>Governance readiness of the institution</span></div>
-      <p class="radar-note">Illustrative example, not real data. The distance between the two lines is the experience-governance gap that an audit measures.</p>
-    </figure>
-  </div>
-</section>
-
-<section id="approach" aria-labelledby="approach-title">
-  <div class="wrap">
-    <h2 id="approach-title">From principle to audit</h2>
-    <p class="sec-lead">Dignity is usually treated as a value that cannot be checked. We turn it into indicators that an institution can observe, report and improve, in four steps.</p>
-    <ol class="steps">
-      <li><h3>Assess</h3><p>Older people, or their carers on their behalf, complete a short assessment across eight dignity domains.</p></li>
-      <li><h3>Audit</h3><p>We check the institution's policies, staffing and complaint routes against the same eight domains.</p></li>
-      <li><h3>Act</h3><p>The gap between the two becomes a short, prioritised action plan the provider can own.</p></li>
-      <li><h3>Re-assess</h3><p>Repeat the assessment on a set schedule to show whether dignity has improved.</p></li>
-    </ol>
-    <div class="gap-callout">
-      <p><strong>The experience-governance gap.</strong> A care home can keep complete records and still leave residents feeling unheard. Measuring what people experience next to what the institution has in place shows where the gap is, and who is responsible for closing it.</p>
+  </section>
+  <section class="section">
+    <div class="container legal-text">
+      <h2>Who we are</h2>
+      <p>CareBridge’07 Dynamic Global Ltd (CAC RC 8734346), incorporated in Nigeria, is the controller of personal information collected through this website and through enquiries made to us. Contact: <a href="mailto:Carebridge07global@gmail.com">Carebridge07global@gmail.com</a>.</p>
+      <h2>What this website collects</h2>
+      <p>This website does not use cookies, analytics, tracking pixels, advertising tools or contact forms. Fonts and images are served from the site itself. Our page hosting provider, GitHub Pages, may keep technical logs such as IP addresses as part of operating its service, under its own privacy statement.</p>
+      <h2>What we receive when you contact us</h2>
+      <p>If you email or message us by WhatsApp or phone, we receive the details you choose to send, such as your name, contact details, organisation and message. We use them only to reply, to provide the service you asked about, and to keep a record of our correspondence. We do not sell personal information or use it for advertising.</p>
+      <h2>Lawful basis and sharing</h2>
+      <p>We process enquiry information on the basis of your request and our legitimate interest in responding, and, where we rely on it, your consent. We share information only with people who help us deliver what you asked for, and only as far as needed, or where the law requires it. Where we use service providers outside Nigeria, we take reasonable steps to protect the information.</p>
+      <h2>How long we keep it</h2>
+      <p>We keep enquiry correspondence only for as long as needed for the purpose it was collected, and then delete or anonymise it, unless the law requires us to keep it longer.</p>
+      <h2>Research and pilot data</h2>
+      <p>Respondent-level research and pilot data are never published on this website. They are held in restricted storage. Public reporting uses only approved aggregate results, with small groups suppressed to protect identities. See <a href="../telemetry/">Care Governance Telemetry</a>.</p>
+      <h2>Our use of artificial intelligence</h2>
+      <p>Where AI tools assist our work, a named person reviews the output. We do not put personal, respondent-level or confidential client information into public AI tools. See the commitments in the <a href="../index.html#ai-agency">AI Agency</a> section.</p>
+      <h2>Your rights</h2>
+      <p>You may ask us to confirm what personal information we hold about you, to give you a copy, to correct it, to delete it, to restrict or stop our use of it, and to withdraw consent where we rely on it. Write to us at the address above. You also have the right to complain to the Nigeria Data Protection Commission.</p>
+      <h2>Changes</h2>
+      <p>We will update this notice when our practices change and show the date at the top.</p>
     </div>
-  </div>
-</section>
-
-<section id="services" class="services" aria-labelledby="services-title">
-  <div class="wrap">
-    <h2 id="services-title">Services</h2>
-    <p class="sec-lead">Early engagements are pilots. We work closely with a small number of providers and agencies while the instruments are being validated.</p>
-
-    <div class="svc">
-      <div><h3>Dignity audits</h3></div>
-      <div>
-        <p>A structured review of how older people experience care in your service, and what your organisation has in place to protect their dignity.</p>
-        <ul>
-          <li>Assessment with the Geriatric Dignity Index, using self-report, assisted or proxy pathways</li>
-          <li>Review of policies, supervision, safeguarding and complaint routes</li>
-          <li>Experience-governance gap report and a prioritised action plan</li>
-        </ul>
-      </div>
-    </div>
-    <div class="svc">
-      <div><h3>Staff training</h3></div>
-      <div>
-        <p>Practical sessions for care workers, supervisors and managers on delivering dignity-centred care and using dignity data in day-to-day practice.</p>
-        <ul>
-          <li>Respect, consent and communication with older people, including those with cognitive impairment</li>
-          <li>Recognising and responding to safeguarding concerns</li>
-          <li>Using assessment results in supervision and team meetings</li>
-        </ul>
-      </div>
-    </div>
-    <div class="svc">
-      <div><h3>Governance advisory</h3></div>
-      <div>
-        <p>Support for agencies and social protection programmes that want dignity written into their monitoring and accountability arrangements.</p>
-        <ul>
-          <li>Indicator design and monitoring frameworks</li>
-          <li>Policy briefs and technical notes</li>
-          <li>Pilot design and evaluation planning</li>
-        </ul>
-      </div>
-    </div>
-    <p class="also">We also work on care facilitation and case management, safeguarding and psychosocial support, applied social research, family and caregiver support, and digital care solutions, through partnerships across Africa and beyond.</p>
-    <div class="engage">
-      <a class="btn btn-dark" href="mailto:Carebridge07global@gmail.com?subject=Dignity%20audit%20enquiry">Request a dignity audit</a>
-      <a class="btn btn-ghost" href="mailto:Carebridge07global@gmail.com?subject=Staff%20training%20enquiry">Ask about staff training</a>
-      <span>Tell us your setting and number of residents or clients, and we will reply by email.</span>
-    </div>
-  </div>
-</section>
-
-<section id="publications" aria-labelledby="pub-title">
-  <div class="wrap">
-    <h2 id="pub-title">Publications &amp; Frameworks</h2>
-    <p class="sec-lead">The instruments below are research tools under development. They are not validated scales and should not be used for high-stakes decisions about individuals.</p>
-
-    <div class="frame-list">
-      <div class="frame">
-        <b>Geriatric Dignity Index (GDI) v0.2</b>
-        <p>Eight domains of dignity in later-life care, a 16-item short field form, and four assessment pathways: self-report, assisted, proxy and unable to assess. Provisional, in field testing in Nigeria and Oman.</p>
-        <span class="chip chip-field">In field testing</span>
-      </div>
-      <div class="frame">
-        <b>Caregiver Resilience Index (CRI)</b>
-        <p>A planned companion measure of the strain, support and resilience of family and professional caregivers.</p>
-        <span class="chip chip-dev">In development</span>
-      </div>
-      <div class="frame">
-        <b>Developmental Agency Index (DAI)</b>
-        <p>A planned measure of agency, participation and developmental opportunity for people who depend on care.</p>
-        <span class="chip chip-dev">In development</span>
-      </div>
-      <div class="frame">
-        <b>Digital Care Telemetry</b>
-        <p>An emerging approach that links field-level care signals, measurement, dashboards, action and reassessment.</p>
-        <span class="chip chip-dev">Emerging</span>
-      </div>
-      <div class="frame">
-        <b>Care Governance Architecture (CGA)</b>
-        <p>The framework that links dignity measurement to institutional responsibility, reporting and action.</p>
-        <span class="chip chip-dev">Research framework</span>
-      </div>
-    </div>
-
-    <div class="books">
-      <article class="book">
-        <div class="cover c1" role="img" aria-label="Cover mockup: The Dignity of Care">
-          <div><div class="t">The Dignity of Care</div><div class="rule"></div><div class="s">Rethinking How We Support the Elderly in a Changing World</div></div>
-          <div class="a">Ayomide Idris Sanni<br>B.Ed, MSW</div>
-        </div>
-        <div>
-          <h3>The Dignity of Care</h3>
-          <p class="meta">Second edition, 2026. Kindle eBook and paperback.</p>
-          <p>A practical manual for families and carers, especially the sandwich generation, on supporting older people with respect in a changing world.</p>
-          <div class="buy"><a class="btn btn-dark" href="https://www.amazon.com/dp/B0HKJSH5YT" rel="noopener">Kindle edition</a> <a class="btn btn-ghost" href="https://www.amazon.com/dp/B0HKD69CXL" rel="noopener">Paperback</a></div>
-        </div>
-      </article>
-      <article class="book">
-        <div class="cover c2" role="img" aria-label="Cover mockup: The Care Governance Deficit">
-          <div><div class="t">The Care Governance Deficit</div><div class="rule"></div><div class="s">Transforming Human Dignity into Auditable Care Metrics in Low- and Middle-Income Countries</div></div>
-          <div class="a">Ayomide Idris Sanni<br>First edition, 2026</div>
-        </div>
-        <div>
-          <h3>The Care Governance Deficit</h3>
-          <p class="meta">First edition, 2026. Manuscript.</p>
-          <p>Introduces the Care Governance Architecture and the Geriatric Dignity Index, and sets out how dignity can become an auditable measure in low- and middle-income countries.</p>
-          <a class="btn btn-ghost" href="mailto:Carebridge07global@gmail.com?subject=Care%20Governance%20Deficit%20summary%20request">Request a summary</a>
-        </div>
-      </article>
-    </div>
-    <p class="mock-note">The covers shown for the two books are design mockups. Research outputs are listed on the founder's <a href="https://orcid.org/0009-0002-4051-2652" rel="noopener">ORCID record</a>.</p>
-  </div>
-</section>
-
-<section id="founder" class="founder" aria-labelledby="founder-title">
-  <div class="wrap">
-    <img src="ayomide.jpg" alt="Portrait of Ayomide Idris Sanni" width="300" height="375">
-    <div>
-      <h2 id="founder-title">Ayomide Idris Sanni, MSW</h2>
-      <p>Social welfare researcher, human services specialist and author, and founder of CareBridge'07. His work sits between social work, adult education, ageing and public governance, and asks how institutions can move beyond delivering services to being accountable for the dignity of the people they serve.</p>
-      <p>He has more than fifteen years of experience in community development, social welfare administration and humanitarian programming in Nigeria, including work with the World Bank-supported NG-CARES programme.</p>
-      <ul class="creds">
-        <li>Master of Social Work, University of Ibadan</li>
-        <li>Bachelor of Education (Adult Education), University of Ibadan</li>
-      </ul>
-      <div class="links">
-        <a href="https://orcid.org/0009-0002-4051-2652" rel="noopener">ORCID: 0009-0002-4051-2652</a>
-        <a href="https://www.linkedin.com/in/ayomide-sanni-971840103" rel="noopener">LinkedIn</a>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section id="contact" class="contact" aria-labelledby="contact-title">
-  <div class="wrap contact-grid">
-    <div>
-      <h2 id="contact-title">Contact</h2>
-      <p class="sec-lead">For audits, training, pilots and research collaboration, write to us. This website does not take payments.</p>
-      <dl>
-        <dt>Business</dt><dd><a href="mailto:Carebridge07global@gmail.com">Carebridge07global@gmail.com</a></dd>
-        <dt>Nigeria</dt><dd><a href="tel:+2348028507370">+234 802 850 7370</a> (WhatsApp Business)</dd>
-        <dt>Oman</dt><dd><a href="tel:+96872122780">+968 7212 2780</a> (calls)</dd>
-        <dt>Research</dt><dd><a href="mailto:ayomidesanni77@gmail.com">ayomidesanni77@gmail.com</a></dd>
-      </dl>
-    </div>
-    <div class="hubs">
-      <h3>Where we work</h3>
-      <p><strong>Nigeria.</strong> Headquarters and field operations.</p>
-      <p><strong>Oman.</strong> Gulf region contact.</p>
-      <a class="btn btn-dark" href="mailto:Carebridge07global@gmail.com?subject=Partnership%20enquiry">Discuss a partnership</a>
-    </div>
-  </div>
-</section>
+  </section>
 </main>
-
 <footer>
-  <div class="wrap">
-    <p><strong>CareBridge'07 Dynamic Global Ltd</strong>, incorporated in Nigeria in August 2025 (RC 8734346).</p>
-    <p>The Geriatric Dignity Index and related instruments are provisional research tools in development and field testing. They are not validated scales, and nothing on this site is clinical, legal or financial advice.</p>
-    <p>&copy; 2026 CareBridge'07 Dynamic Global Ltd.</p>
+  <div class="container footer-legal" style="padding:34px 0">
+    <p>CareBridge’07 Dynamic Global Ltd · CAC RC 8734346</p>
+    <p><a href="../index.html">Return to the main site</a></p>
   </div>
 </footer>
-
-<script>
-(function(){
-  var b=document.getElementById('menu-toggle'),n=document.getElementById('site-nav');
-  if(!b||!n)return;
-  b.addEventListener('click',function(){var o=n.classList.toggle('open');b.setAttribute('aria-expanded',o?'true':'false');});
-  n.addEventListener('click',function(e){if(e.target.tagName==='A'){n.classList.remove('open');b.setAttribute('aria-expanded','false');}});
-})();
-</script>
+<script src="../script.js"></script>
 </body>
 </html>
